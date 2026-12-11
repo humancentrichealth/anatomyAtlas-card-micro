@@ -1,0 +1,19 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+@prefix a: <https://schema.qualiadb.org/medical-atlas#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+<urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2> a a:MyocardialMicrovascularBed ;
+    rdfs:label "Adult myocardial arteriole-capillary-venule bed" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    a:anatomicalReference <http://purl.org/sig/ont/fma/fma86084> ;
+    a:anatomicalContext <http://purl.obolibrary.org/obo/UBERON_0002349> ;
+    a:hasPart <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall>, <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen>, <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen> .
+<urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall> a a:VascularWall .
+<urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen> a a:NamedCavity ;
+    a:containedIn <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall> ;
+    a:anatomicalReference <http://purl.org/sig/ont/fma/fma63182>, <http://purl.org/sig/ont/fma/fma63194>, <http://purl.obolibrary.org/obo/UBERON_0001980>, <http://purl.obolibrary.org/obo/UBERON_0001982> ;
+    a:anastomosesWith <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen> .
+<urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen> a a:NamedCavity ;
+    a:containedIn <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall> ;
+    a:anatomicalReference <http://purl.org/sig/ont/fma/fma63191>, <http://purl.obolibrary.org/obo/UBERON_0035428> .

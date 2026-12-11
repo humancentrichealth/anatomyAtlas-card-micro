@@ -1,0 +1,9 @@
+{
+  "job": "CARD-MICRO",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The adult myocardial microvascular chart depicts the linked arteriole, capillary and venule bed.",
+  "openScope": "Perfusion under physiological loading and donor-specific capillary densities remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2"
+}

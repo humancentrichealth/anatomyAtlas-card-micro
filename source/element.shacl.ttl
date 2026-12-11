@@ -1,0 +1,12 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+@prefix a: <https://schema.qualiadb.org/medical-atlas#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+a:MicrovascularBedShape a sh:NodeShape ;
+    sh:targetClass a:MyocardialMicrovascularBed ;
+    sh:property [ sh:path a:hasPart ; sh:hasValue <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall> ] ;
+    sh:property [ sh:path a:hasPart ; sh:hasValue <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen> ] ;
+    sh:property [ sh:path a:hasPart ; sh:hasValue <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen> ] .
+a:MicrovascularCavityShape a sh:NodeShape ;
+    sh:targetClass a:NamedCavity ;
+    sh:property [ sh:path a:containedIn ; sh:hasValue <urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall> ; sh:maxCount 1 ] .

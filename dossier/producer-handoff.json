@@ -1,0 +1,817 @@
+{
+  "rights": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "wave": 60,
+  "job": "CARD-MICRO",
+  "jobIds": [
+    "CARD-MICRO"
+  ],
+  "slug": "adult-myocardial-arteriole-capillary-venule-anastomotic-bed",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2",
+  "windowsFolder": "card-micro-capillary-r2",
+  "packageRoot": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2",
+  "candidateRun": "canonical",
+  "sourceRoot": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source",
+  "nativeAuthoring": "rework",
+  "status": "engineering-candidate",
+  "producer": "w60-p8-myocardial-capillary-bed",
+  "candidateAssets": [
+    {
+      "slug": "adult-myocardial-arteriole-capillary-venule-anastomotic-bed",
+      "assetId": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2",
+      "candidateRun": "canonical",
+      "role": "candidate"
+    }
+  ],
+  "synth": {
+    "path": "C:/github/synth/target-prod/debug/synth.exe",
+    "sha256": "8f482ddbda9bf10644d927b88e6f6a25159f6f4ace2f8bcd087a06382a177e04",
+    "bytes": 80540672
+  },
+  "authorScript": {
+    "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/author.py",
+    "sha256": "1798ee1e3000bf079a687c1e9d73193ed362af487f8c2734d673a2b24f15327d",
+    "bytes": 40470
+  },
+  "package": {
+    "overlayHmc": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.hmc",
+      "sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+      "bytes": 2372793
+    },
+    "overlay10d": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d",
+      "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6",
+      "bytes": 450560,
+      "archetype_entity_id": "e91d398f1f90fb0931b1b10aca2bfd0d",
+      "typed": {
+        "0x304": 1,
+        "0x305": 4,
+        "0x306": 1,
+        "0x307": 1
+      },
+      "section_types": {
+        "0x01": 82948,
+        "0x07": 154,
+        "0x08": 4565,
+        "0x0f": 448,
+        "0x10": 224,
+        "0x12": 64,
+        "0x18": 361792
+      },
+      "has_sdfb": true,
+      "has_holo": true,
+      "has_cbld": true,
+      "has_aref": false,
+      "has_iovr": false,
+      "has_inst": false,
+      "has_skl2": true,
+      "holo_magic": "HOLO",
+      "sdfb_magic": "SDFB",
+      "cbld_magic": "CBLD",
+      "inline_mesh": true,
+      "mesh_vertex_count": 4606,
+      "mesh_triangle_count": 9212,
+      "cavityIris": {
+        "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen": true,
+        "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen": true
+      },
+      "closedComponents": [
+        {
+          "faces": 4604,
+          "eulerCharacteristic": 0,
+          "nonTwoSidedEdges": 0,
+          "signedVolume6Quantized": 267691496405282
+        },
+        {
+          "faces": 4608,
+          "eulerCharacteristic": 0,
+          "nonTwoSidedEdges": 0,
+          "signedVolume6Quantized": -101429873904314
+        }
+      ],
+      "patencySample": {
+        "routes": {
+          "arteriolarJunction": {
+            "samples": 41,
+            "wallHits": 0
+          },
+          "rightCapillaryPath": {
+            "samples": 181,
+            "wallHits": 0
+          },
+          "venularJunction": {
+            "samples": 41,
+            "wallHits": 0
+          },
+          "leftCapillaryPath": {
+            "samples": 181,
+            "wallHits": 0
+          }
+        },
+        "shellWallSamples": 64,
+        "requiredWallSamples": 64,
+        "pass": true
+      },
+      "memberKey": "outputs/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d"
+    },
+    "overlaySdfb": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.sdfb",
+      "sha256": "357990335d63215622ecf4284537e10e4a025185b3f696e147323882144b1153",
+      "bytes": 361792
+    },
+    "overlayQ42": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/element.q42",
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f",
+      "bytes": 2967
+    },
+    "overlayQ42Unique": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5",
+      "bytes": 2967
+    },
+    "canonicalQ42Member": "outputs/semantics/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+    "overlayVibe": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/source.vibe",
+      "sha256": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3",
+      "bytes": 97759
+    },
+    "strictReopen": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/strict/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.hmc",
+      "sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+      "bytes": 2372793,
+      "match": true
+    },
+    "previews": {
+      "front": {
+        "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview/front-view-assumed.png",
+        "sha256": "c6c2aac4406310231514a42a6aa7618e5863bce6c226f84ec616566984453c22",
+        "bytes": 333349
+      },
+      "side": {
+        "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview/side-view-assumed.png",
+        "sha256": "867cbca5e929917ef803e6fc03e82f584a7cfe48a9e18e5f65f7881559a45bb6",
+        "bytes": 332057
+      },
+      "threeQuarter": {
+        "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview/three-quarter-view-assumed.png",
+        "sha256": "fb6ced9788f1d904d72b11d7080d42538fbed996debbc7f65be27199861dfe37",
+        "bytes": 367264
+      }
+    },
+    "primaryCutSource10d": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/microvascular-unrigged.10d",
+      "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014",
+      "bytes": 448576
+    },
+    "secondary10d": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/postcapillary-venular-lumen.10d",
+      "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e",
+      "bytes": 378240
+    },
+    "secondarySdfb": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/postcapillary-venular-lumen.sdfb",
+      "sha256": "2c74fb80a8c1886dc40c3bab11a696f585670006ac28cca7c0b46ea59d65dcb5",
+      "bytes": 291520
+    },
+    "verifyOutputs": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical-verify.log",
+      "sha256": "4819045e3f45c5245afb190ab359bf39547719f428a66beddbd7557d1a1828c7",
+      "bytes": 1936
+    },
+    "validateModel": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical-validate.log",
+      "sha256": "f5d48070e3f8c58dccf3c3496ba84383ac0e9a9a1e30ddd8a1cc9971c236fac3",
+      "bytes": 3755
+    },
+    "ontologyConfirmation": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/ontology-confirmation.json",
+      "sha256": "c45d00346738f7e432ac0188114114028ddacf15c854b1bcef0d03bed9ea5f28",
+      "bytes": 16411
+    }
+  },
+  "inspect10d": {
+    "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6",
+    "archetype_entity_id": "e91d398f1f90fb0931b1b10aca2bfd0d",
+    "bytes": 450560,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 82948,
+      "0x07": 154,
+      "0x08": 4565,
+      "0x0f": 448,
+      "0x10": 224,
+      "0x12": 64,
+      "0x18": 361792
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 4606,
+    "mesh_triangle_count": 9212,
+    "cavityIris": {
+      "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen": true,
+      "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen": true
+    },
+    "closedComponents": [
+      {
+        "faces": 4604,
+        "eulerCharacteristic": 0,
+        "nonTwoSidedEdges": 0,
+        "signedVolume6Quantized": 267691496405282
+      },
+      {
+        "faces": 4608,
+        "eulerCharacteristic": 0,
+        "nonTwoSidedEdges": 0,
+        "signedVolume6Quantized": -101429873904314
+      }
+    ],
+    "patencySample": {
+      "routes": {
+        "arteriolarJunction": {
+          "samples": 41,
+          "wallHits": 0
+        },
+        "rightCapillaryPath": {
+          "samples": 181,
+          "wallHits": 0
+        },
+        "venularJunction": {
+          "samples": 41,
+          "wallHits": 0
+        },
+        "leftCapillaryPath": {
+          "samples": 181,
+          "wallHits": 0
+        }
+      },
+      "shellWallSamples": 64,
+      "requiredWallSamples": 64,
+      "pass": true
+    }
+  },
+  "reopenMatch": true,
+  "cutaways": {
+    "transverse-microbed": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/sections/transverse-microbed.json",
+      "wall_triangles": 4984,
+      "cut_wall_triangles": 4984,
+      "lumen_triangles": 2512,
+      "triangle_count": 138768,
+      "schema": "qualia.sdfb-cutaway/v1",
+      "plane_abcd": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "pick_groups": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall",
+          "index_count": 393816,
+          "surface_region": 0
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall",
+          "index_count": 14952,
+          "surface_region": 1
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen",
+          "index_count": 7536,
+          "surface_region": 2
+        }
+      ],
+      "sourceMember": {
+        "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/microvascular-unrigged.10d",
+        "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014",
+        "bytes": 448576
+      },
+      "sha256": "ca396f95d44703653412579a90f1f4cf7a89caca160bee05eacda898b0310c7f",
+      "bytes": 1169
+    },
+    "longitudinal-anastomosis": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/sections/longitudinal-anastomosis.json",
+      "wall_triangles": 18160,
+      "cut_wall_triangles": 18160,
+      "lumen_triangles": 25554,
+      "triangle_count": 140389,
+      "schema": "qualia.sdfb-cutaway/v1",
+      "plane_abcd": [
+        0.573576436351046,
+        0.0,
+        0.8191520442889918,
+        0.0
+      ],
+      "pick_groups": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall",
+          "index_count": 290025,
+          "surface_region": 0
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall",
+          "index_count": 54480,
+          "surface_region": 1
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen",
+          "index_count": 76662,
+          "surface_region": 2
+        }
+      ],
+      "sourceMember": {
+        "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/microvascular-unrigged.10d",
+        "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014",
+        "bytes": 448576
+      },
+      "sha256": "23a106075f961a14c76a5310b6f5ddc37be38f364a54087c7e5b78055c9b098b",
+      "bytes": 1201
+    },
+    "oblique-capillary-plexus": {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/sections/oblique-capillary-plexus.json",
+      "wall_triangles": 5502,
+      "cut_wall_triangles": 5502,
+      "lumen_triangles": 3702,
+      "triangle_count": 184780,
+      "schema": "qualia.sdfb-cutaway/v1",
+      "plane_abcd": [
+        0.1644794815191605,
+        0.958,
+        0.23490104368156556,
+        -0.02088
+      ],
+      "pick_groups": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall",
+          "index_count": 526728,
+          "surface_region": 0
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall",
+          "index_count": 16506,
+          "surface_region": 1
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen",
+          "index_count": 11106,
+          "surface_region": 2
+        }
+      ],
+      "sourceMember": {
+        "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/postcapillary-venular-lumen.10d",
+        "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e",
+        "bytes": 378240
+      },
+      "sha256": "9f2f2f9cae809eb20bce5e51926a90c18be8d8e607d8a1e24dcaf18864cbb2b0",
+      "bytes": 1195
+    }
+  },
+  "cavityIriGate": {
+    "primary10dFragments": [
+      {
+        "fragment": "#arteriolar-capillary-microvascular-lumen",
+        "present": true
+      },
+      {
+        "fragment": "#postcapillary-venular-lumen",
+        "present": true
+      }
+    ],
+    "missingPrimaryFragments": [],
+    "pickGroups": [
+      {
+        "section": "longitudinal-anastomosis.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall"
+      },
+      {
+        "section": "longitudinal-anastomosis.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall"
+      },
+      {
+        "section": "longitudinal-anastomosis.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen"
+      },
+      {
+        "section": "oblique-capillary-plexus.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall"
+      },
+      {
+        "section": "oblique-capillary-plexus.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall"
+      },
+      {
+        "section": "oblique-capillary-plexus.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen"
+      },
+      {
+        "section": "transverse-microbed.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall"
+      },
+      {
+        "section": "transverse-microbed.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#microvascular-wall"
+      },
+      {
+        "section": "transverse-microbed.json",
+        "iri": "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen"
+      }
+    ],
+    "pickGroupChildHits": [
+      "#arteriolar-capillary-microvascular-lumen",
+      "#postcapillary-venular-lumen"
+    ],
+    "collapsedOntoSingleLumen": false,
+    "pass": true
+  },
+  "nativePreview": {
+    "receipt": {
+      "projection": {
+        "active_harmonic_order": 12,
+        "bounds_max": [
+          0.01105487160384655,
+          0.022152619436383247,
+          0.011482002213597298
+        ],
+        "bounds_min": [
+          -0.010457910597324371,
+          -0.023189999163150787,
+          -0.00853480864316225
+        ],
+        "camera_aspect": 1.0,
+        "camera_distance": 0.07624348998069763,
+        "camera_fit_margin": 1.0800000429153442,
+        "camera_target": [
+          0.0002984805032610893,
+          -0.00051868986338377,
+          0.0014735967852175236
+        ],
+        "colors": "absent-renderer-default",
+        "field_representation": "QuantizedMesh",
+        "holo_segment_count": 1,
+        "lighting": {
+          "ambient_intensity": 0.44999998807907104,
+          "clear_color": [
+            0.3400000035762787,
+            0.3400000035762787,
+            0.3400000035762787,
+            1.0
+          ],
+          "direct_intensity": 1.7999999523162842,
+          "environment_additive_fallback_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sun_direction": [
+            0.40824830532073975,
+            0.8164966106414795,
+            0.40824830532073975
+          ]
+        },
+        "materials": "legacy-default-material",
+        "normals": "absent-renderer-derived",
+        "requested_camera_distance": 0.07624348998069763,
+        "screen_space_ao_available": true,
+        "screen_space_ao_radius_m": 0.05000000074505806,
+        "screen_space_ao_samples": 12,
+        "screen_space_ao_strength": 0.75,
+        "shadows_available": true,
+        "tangents": "absent-renderer-derived",
+        "texture_coordinates": "absent",
+        "triangle_count": 9212,
+        "vertex_count": 4606,
+        "vertical_tan_half_fov": 0.4142135679721832
+      },
+      "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+      "schema": "synth.native-10d-preview/v1",
+      "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+      "source": {
+        "bytes": 450560,
+        "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d",
+        "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6"
+      },
+      "textures": {
+        "asset_key": "outputs/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d",
+        "hmc_sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+        "requested": 0,
+        "resident": 0
+      },
+      "views": [
+        {
+          "bytes": 367264,
+          "camera_distance_applied": 0.07624348998069763,
+          "camera_distance_requested": 0.07624348998069763,
+          "camera_pitch": 0.2800000011920929,
+          "camera_target": [
+            0.0002984805032610893,
+            -0.00051868986338377,
+            0.0014735967852175236
+          ],
+          "camera_yaw": 0.7200000286102295,
+          "file": "three-quarter-view-assumed.png",
+          "height": 2048,
+          "sha256": "fb6ced9788f1d904d72b11d7080d42538fbed996debbc7f65be27199861dfe37",
+          "width": 2048
+        },
+        {
+          "bytes": 332057,
+          "camera_distance_applied": 0.07624348998069763,
+          "camera_distance_requested": 0.07624348998069763,
+          "camera_pitch": 0.11999999731779099,
+          "camera_target": [
+            0.0002984805032610893,
+            -0.00051868986338377,
+            0.0014735967852175236
+          ],
+          "camera_yaw": 1.5707963705062866,
+          "file": "side-view-assumed.png",
+          "height": 2048,
+          "sha256": "867cbca5e929917ef803e6fc03e82f584a7cfe48a9e18e5f65f7881559a45bb6",
+          "width": 2048
+        },
+        {
+          "bytes": 333349,
+          "camera_distance_applied": 0.07624348998069763,
+          "camera_distance_requested": 0.07624348998069763,
+          "camera_pitch": 0.11999999731779099,
+          "camera_target": [
+            0.0002984805032610893,
+            -0.00051868986338377,
+            0.0014735967852175236
+          ],
+          "camera_yaw": 0.0,
+          "file": "front-view-assumed.png",
+          "height": 2048,
+          "sha256": "c6c2aac4406310231514a42a6aa7618e5863bce6c226f84ec616566984453c22",
+          "width": 2048
+        }
+      ]
+    },
+    "dir": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview"
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.hmc",
+      "sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+      "bytes": 2372793
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d",
+      "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6",
+      "bytes": 450560,
+      "archetype_entity_id": "e91d398f1f90fb0931b1b10aca2bfd0d",
+      "typed": {
+        "0x304": 1,
+        "0x305": 4,
+        "0x306": 1,
+        "0x307": 1
+      },
+      "section_types": {
+        "0x01": 82948,
+        "0x07": 154,
+        "0x08": 4565,
+        "0x0f": 448,
+        "0x10": 224,
+        "0x12": 64,
+        "0x18": 361792
+      },
+      "has_sdfb": true,
+      "has_holo": true,
+      "has_cbld": true,
+      "has_aref": false,
+      "has_iovr": false,
+      "has_inst": false,
+      "has_skl2": true,
+      "holo_magic": "HOLO",
+      "sdfb_magic": "SDFB",
+      "cbld_magic": "CBLD",
+      "inline_mesh": true,
+      "mesh_vertex_count": 4606,
+      "mesh_triangle_count": 9212,
+      "cavityIris": {
+        "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#arteriolar-capillary-microvascular-lumen": true,
+        "urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2#postcapillary-venular-lumen": true
+      },
+      "closedComponents": [
+        {
+          "faces": 4604,
+          "eulerCharacteristic": 0,
+          "nonTwoSidedEdges": 0,
+          "signedVolume6Quantized": 267691496405282
+        },
+        {
+          "faces": 4608,
+          "eulerCharacteristic": 0,
+          "nonTwoSidedEdges": 0,
+          "signedVolume6Quantized": -101429873904314
+        }
+      ],
+      "patencySample": {
+        "routes": {
+          "arteriolarJunction": {
+            "samples": 41,
+            "wallHits": 0
+          },
+          "rightCapillaryPath": {
+            "samples": 181,
+            "wallHits": 0
+          },
+          "venularJunction": {
+            "samples": 41,
+            "wallHits": 0
+          },
+          "leftCapillaryPath": {
+            "samples": 181,
+            "wallHits": 0
+          }
+        },
+        "shellWallSamples": 64,
+        "requiredWallSamples": 64,
+        "pass": true
+      },
+      "memberKey": "outputs/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.sdfb",
+      "sha256": "357990335d63215622ecf4284537e10e4a025185b3f696e147323882144b1153",
+      "bytes": 361792
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/element.q42",
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f",
+      "bytes": 2967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5",
+      "bytes": 2967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/source.vibe",
+      "sha256": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3",
+      "bytes": 97759
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/strict/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.hmc",
+      "sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+      "bytes": 2372793,
+      "match": true
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/microvascular-unrigged.10d",
+      "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014",
+      "bytes": 448576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/postcapillary-venular-lumen.10d",
+      "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e",
+      "bytes": 378240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/postcapillary-venular-lumen.sdfb",
+      "sha256": "2c74fb80a8c1886dc40c3bab11a696f585670006ac28cca7c0b46ea59d65dcb5",
+      "bytes": 291520
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical-verify.log",
+      "sha256": "4819045e3f45c5245afb190ab359bf39547719f428a66beddbd7557d1a1828c7",
+      "bytes": 1936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical-validate.log",
+      "sha256": "f5d48070e3f8c58dccf3c3496ba84383ac0e9a9a1e30ddd8a1cc9971c236fac3",
+      "bytes": 3755
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/ontology-confirmation.json",
+      "sha256": "c45d00346738f7e432ac0188114114028ddacf15c854b1bcef0d03bed9ea5f28",
+      "bytes": 16411
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "c6c2aac4406310231514a42a6aa7618e5863bce6c226f84ec616566984453c22",
+      "bytes": 333349
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "867cbca5e929917ef803e6fc03e82f584a7cfe48a9e18e5f65f7881559a45bb6",
+      "bytes": 332057
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "fb6ced9788f1d904d72b11d7080d42538fbed996debbc7f65be27199861dfe37",
+      "bytes": 367264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/sections/transverse-microbed.json",
+      "sha256": "ca396f95d44703653412579a90f1f4cf7a89caca160bee05eacda898b0310c7f",
+      "bytes": 1169
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/sections/longitudinal-anastomosis.json",
+      "sha256": "23a106075f961a14c76a5310b6f5ddc37be38f364a54087c7e5b78055c9b098b",
+      "bytes": 1201
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/export/sections/oblique-capillary-plexus.json",
+      "sha256": "9f2f2f9cae809eb20bce5e51926a90c18be8d8e607d8a1e24dcaf18864cbb2b0",
+      "bytes": 1195
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/source.vibe",
+      "sha256": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3",
+      "bytes": 97759
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/source-register.json",
+      "sha256": "c869fc7fc5bd66c07f506e031b464452d6043fc316c3a612ae182a7f47a237a6",
+      "bytes": 265
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/landmarks.json",
+      "sha256": "b414473f1b28fa71f478a60b6c7ee1e0e6bf1b4e5634b82921f4d513abad1cba",
+      "bytes": 549
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/element.n3",
+      "sha256": "b095c039d3209bc1beaf4a512785784326e55f97da021317af4e76c6b285b5d0",
+      "bytes": 2600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/element.q42",
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f",
+      "bytes": 2967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5",
+      "bytes": 2967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/element.shacl.ttl",
+      "sha256": "ffb66851b652effc7cfe81b610fbc1f497f2d39a0fc1e33bc61e503e123fd041",
+      "bytes": 1217
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/element.shex",
+      "sha256": "67e2cb1d3f4ce7d8aa5711ac45f26a729144c85575b40259c1475e37928e88c8",
+      "bytes": 375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/partonomy-rules.n3",
+      "sha256": "235498fcc08db5f1407ab458a1ac41ba8a9b88f05851c5a9af533ac3e5e91248",
+      "bytes": 356
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/authorship.n3",
+      "sha256": "a6199e3902aba70e9729282dc0b6f6982137f4cff434f223585579c6a5a91437",
+      "bytes": 556
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/manifest.q42.yaml",
+      "sha256": "cf94b749dbf4f9ce6313b088a2afb1eeb07a83f1f2f7e58ebb782111ab9b3f68",
+      "bytes": 2156
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/source/species.md",
+      "sha256": "47b2f874a3ca00b8d903b9164a4903b85ea1c5958d2be10c0fc5a0d2090d88c8",
+      "bytes": 1441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/author.py",
+      "sha256": "1798ee1e3000bf079a687c1e9d73193ed362af487f8c2734d673a2b24f15327d",
+      "bytes": 40470
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave60/card-micro-capillary-r2/canonical/adult-myocardial-arteriole-capillary-venule-anastomotic-bed.html",
+      "sha256": "c494a31589be33eaa812f87ff73d1ecf433447760e821fb173280c3c1290ff43",
+      "bytes": 4193722
+    }
+  ],
+  "semanticScope": {
+    "longitudinal-anastomosis": "The rolled longitudinal section exposes the feeding split and paths and leaves the collector out of plane.",
+    "transverse-microbed": "The centre plane intersects the separated loop paths under the shared arteriolar-capillary binding.",
+    "oblique-capillary-plexus": "The oblique terminal plane intersects the widened collecting junction under the postcapillary venular binding.",
+    "continuousLumen": "Both seals encode the same connected wall with different per-cut bindings, corresponding to separate named regions of one communicating lumen.",
+    "teachingScale": "400× enlargement with rendered coordinates multiplied by 0.0025 for illustrative physical-scale coordinates."
+  }
+}

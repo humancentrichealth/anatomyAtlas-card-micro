@@ -1,0 +1,6 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+PREFIX a: <https://schema.qualiadb.org/medical-atlas#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+a:MicrovascularBed { rdfs:label LITERAL ; a:hasPart IRI {3} }
+a:Cavity { a:containedIn IRI ; a:anatomicalReference IRI+ ; a:anastomosesWith @a:Cavity? }

@@ -1,0 +1,5 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+@prefix a: <https://schema.qualiadb.org/medical-atlas#> .
+{ ?bed a:hasPart ?wall . ?lumen a:containedIn ?wall . } => { ?lumen a:containedIn ?bed . } .
+{ ?arterial a:anastomosesWith ?venular . } => { ?venular a:anastomosesWith ?arterial . } .

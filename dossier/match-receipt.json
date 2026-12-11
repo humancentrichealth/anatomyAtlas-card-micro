@@ -1,0 +1,519 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2",
+  "handoff_bytes": 33188,
+  "handoff_sha256": "7433dea72ecd8b8cdab7c44ec12c42109dcec5e72dcc612938366f30a7af8878",
+  "checked_at": "2026-11-29T05:10:56.025018+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.hmc",
+      "bytes": 2372793,
+      "sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+      "claimed": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d",
+      "bytes": 450560,
+      "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6",
+      "claimed": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.sdfb",
+      "bytes": 361792,
+      "sha256": "357990335d63215622ecf4284537e10e4a025185b3f696e147323882144b1153",
+      "claimed": "357990335d63215622ecf4284537e10e4a025185b3f696e147323882144b1153"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\element.q42",
+      "bytes": 2967,
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f",
+      "claimed": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "bytes": 2967,
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5",
+      "claimed": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\source.vibe",
+      "bytes": 97759,
+      "sha256": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3",
+      "claimed": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\strict\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.hmc",
+      "bytes": 2372793,
+      "sha256": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da",
+      "claimed": "1929249b5385288e6a4c8abfd34ee34f4930a590285a034f23056989e90243da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\microvascular-unrigged.10d",
+      "bytes": 448576,
+      "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014",
+      "claimed": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\postcapillary-venular-lumen.10d",
+      "bytes": 378240,
+      "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e",
+      "claimed": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\postcapillary-venular-lumen.sdfb",
+      "bytes": 291520,
+      "sha256": "2c74fb80a8c1886dc40c3bab11a696f585670006ac28cca7c0b46ea59d65dcb5",
+      "claimed": "2c74fb80a8c1886dc40c3bab11a696f585670006ac28cca7c0b46ea59d65dcb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical-verify.log",
+      "bytes": 1936,
+      "sha256": "4819045e3f45c5245afb190ab359bf39547719f428a66beddbd7557d1a1828c7",
+      "claimed": "4819045e3f45c5245afb190ab359bf39547719f428a66beddbd7557d1a1828c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical-validate.log",
+      "bytes": 3755,
+      "sha256": "f5d48070e3f8c58dccf3c3496ba84383ac0e9a9a1e30ddd8a1cc9971c236fac3",
+      "claimed": "f5d48070e3f8c58dccf3c3496ba84383ac0e9a9a1e30ddd8a1cc9971c236fac3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\ontology-confirmation.json",
+      "bytes": 16411,
+      "sha256": "c45d00346738f7e432ac0188114114028ddacf15c854b1bcef0d03bed9ea5f28",
+      "claimed": "c45d00346738f7e432ac0188114114028ddacf15c854b1bcef0d03bed9ea5f28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 333349,
+      "sha256": "c6c2aac4406310231514a42a6aa7618e5863bce6c226f84ec616566984453c22",
+      "claimed": "c6c2aac4406310231514a42a6aa7618e5863bce6c226f84ec616566984453c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 332057,
+      "sha256": "867cbca5e929917ef803e6fc03e82f584a7cfe48a9e18e5f65f7881559a45bb6",
+      "claimed": "867cbca5e929917ef803e6fc03e82f584a7cfe48a9e18e5f65f7881559a45bb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 367264,
+      "sha256": "fb6ced9788f1d904d72b11d7080d42538fbed996debbc7f65be27199861dfe37",
+      "claimed": "fb6ced9788f1d904d72b11d7080d42538fbed996debbc7f65be27199861dfe37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\sections\\transverse-microbed.json",
+      "bytes": 1169,
+      "sha256": "ca396f95d44703653412579a90f1f4cf7a89caca160bee05eacda898b0310c7f",
+      "claimed": "ca396f95d44703653412579a90f1f4cf7a89caca160bee05eacda898b0310c7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\sections\\longitudinal-anastomosis.json",
+      "bytes": 1201,
+      "sha256": "23a106075f961a14c76a5310b6f5ddc37be38f364a54087c7e5b78055c9b098b",
+      "claimed": "23a106075f961a14c76a5310b6f5ddc37be38f364a54087c7e5b78055c9b098b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\sections\\oblique-capillary-plexus.json",
+      "bytes": 1195,
+      "sha256": "9f2f2f9cae809eb20bce5e51926a90c18be8d8e607d8a1e24dcaf18864cbb2b0",
+      "claimed": "9f2f2f9cae809eb20bce5e51926a90c18be8d8e607d8a1e24dcaf18864cbb2b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\source.vibe",
+      "bytes": 97759,
+      "sha256": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3",
+      "claimed": "d637901037b164318162d341628fd247087b93d545139a40531af259da2459b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\source-register.json",
+      "bytes": 265,
+      "sha256": "c869fc7fc5bd66c07f506e031b464452d6043fc316c3a612ae182a7f47a237a6",
+      "claimed": "c869fc7fc5bd66c07f506e031b464452d6043fc316c3a612ae182a7f47a237a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\landmarks.json",
+      "bytes": 549,
+      "sha256": "b414473f1b28fa71f478a60b6c7ee1e0e6bf1b4e5634b82921f4d513abad1cba",
+      "claimed": "b414473f1b28fa71f478a60b6c7ee1e0e6bf1b4e5634b82921f4d513abad1cba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\element.n3",
+      "bytes": 2600,
+      "sha256": "b095c039d3209bc1beaf4a512785784326e55f97da021317af4e76c6b285b5d0",
+      "claimed": "b095c039d3209bc1beaf4a512785784326e55f97da021317af4e76c6b285b5d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\element.q42",
+      "bytes": 2967,
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f",
+      "claimed": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "bytes": 2967,
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5",
+      "claimed": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\element.shacl.ttl",
+      "bytes": 1217,
+      "sha256": "ffb66851b652effc7cfe81b610fbc1f497f2d39a0fc1e33bc61e503e123fd041",
+      "claimed": "ffb66851b652effc7cfe81b610fbc1f497f2d39a0fc1e33bc61e503e123fd041"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\element.shex",
+      "bytes": 375,
+      "sha256": "67e2cb1d3f4ce7d8aa5711ac45f26a729144c85575b40259c1475e37928e88c8",
+      "claimed": "67e2cb1d3f4ce7d8aa5711ac45f26a729144c85575b40259c1475e37928e88c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\partonomy-rules.n3",
+      "bytes": 356,
+      "sha256": "235498fcc08db5f1407ab458a1ac41ba8a9b88f05851c5a9af533ac3e5e91248",
+      "claimed": "235498fcc08db5f1407ab458a1ac41ba8a9b88f05851c5a9af533ac3e5e91248"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\authorship.n3",
+      "bytes": 556,
+      "sha256": "a6199e3902aba70e9729282dc0b6f6982137f4cff434f223585579c6a5a91437",
+      "claimed": "a6199e3902aba70e9729282dc0b6f6982137f4cff434f223585579c6a5a91437"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\manifest.q42.yaml",
+      "bytes": 2156,
+      "sha256": "cf94b749dbf4f9ce6313b088a2afb1eeb07a83f1f2f7e58ebb782111ab9b3f68",
+      "claimed": "cf94b749dbf4f9ce6313b088a2afb1eeb07a83f1f2f7e58ebb782111ab9b3f68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\source\\species.md",
+      "bytes": 1441,
+      "sha256": "47b2f874a3ca00b8d903b9164a4903b85ea1c5958d2be10c0fc5a0d2090d88c8",
+      "claimed": "47b2f874a3ca00b8d903b9164a4903b85ea1c5958d2be10c0fc5a0d2090d88c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\author.py",
+      "bytes": 40470,
+      "sha256": "1798ee1e3000bf079a687c1e9d73193ed362af487f8c2734d673a2b24f15327d",
+      "claimed": "1798ee1e3000bf079a687c1e9d73193ed362af487f8c2734d673a2b24f15327d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.html",
+      "bytes": 4193722,
+      "sha256": "c494a31589be33eaa812f87ff73d1ecf433447760e821fb173280c3c1290ff43",
+      "claimed": "c494a31589be33eaa812f87ff73d1ecf433447760e821fb173280c3c1290ff43"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a-strict.hmc",
+      "bytes": 2346619,
+      "sha256": "9b2be1f49280cd93165c08c1cdc691f4653b0d6ca7d811dd1154037163e0a6ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a.hmc",
+      "bytes": 2346619,
+      "sha256": "9b2be1f49280cd93165c08c1cdc691f4653b0d6ca7d811dd1154037163e0a6ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-b.hmc",
+      "bytes": 2375321,
+      "sha256": "d6bfef5207c2bd453b9544ba1c5bf4d01214f182a12414c4bc9c7a6ecc624b63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-d.hmc",
+      "bytes": 2863416,
+      "sha256": "9d8ef8a5327059d61e1a1e85661ce1218b31ad91df7daf8a4b49bc3a14a445bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e-strict.hmc",
+      "bytes": 2634045,
+      "sha256": "e7ceb9c64f23d70d0e56a5c3b20fa4df4be693cc2e4029831e640ba5809f19b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e.hmc",
+      "bytes": 2634045,
+      "sha256": "e7ceb9c64f23d70d0e56a5c3b20fa4df4be693cc2e4029831e640ba5809f19b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f-strict.hmc",
+      "bytes": 2670912,
+      "sha256": "d1bcd03472f74aef5ec75d43cccf0d6e77f565fe16f0afd65cbf38c1b6653c74"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f.hmc",
+      "bytes": 2670912,
+      "sha256": "d1bcd03472f74aef5ec75d43cccf0d6e77f565fe16f0afd65cbf38c1b6653c74"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g-strict.hmc",
+      "bytes": 2363685,
+      "sha256": "3c6c960799fef81b3b9d357bad0871fa0b84af3d981f32211e2484789768abc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g.hmc",
+      "bytes": 2363685,
+      "sha256": "3c6c960799fef81b3b9d357bad0871fa0b84af3d981f32211e2484789768abc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a\\card-micro-capillary-r2.10d",
+      "bytes": 628032,
+      "sha256": "474317916118fb630979c7597cc63e340eb0036f43dcde360ca3f037554ba394"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a\\postcapillary-venular-lumen.10d",
+      "bytes": 540736,
+      "sha256": "016f43392b3957b6b1a0dc51ef31958ff38168387c6a3878e30c78724b35cf52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a-strict\\card-micro-capillary-r2.10d",
+      "bytes": 628032,
+      "sha256": "474317916118fb630979c7597cc63e340eb0036f43dcde360ca3f037554ba394"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a-strict\\postcapillary-venular-lumen.10d",
+      "bytes": 540736,
+      "sha256": "016f43392b3957b6b1a0dc51ef31958ff38168387c6a3878e30c78724b35cf52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-b\\card-micro-capillary-r2.10d",
+      "bytes": 629248,
+      "sha256": "1b5458db3865f7246ba0f4a3cc01ae554bd7c9b6f33c1ca722b7df982f5bfd01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-b\\postcapillary-venular-lumen.10d",
+      "bytes": 529280,
+      "sha256": "95351575193c335c7cb5c1b8a70a5737a45655b0d3ce8f1a2ab783611e686b84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-d\\card-micro-capillary-r2.10d",
+      "bytes": 584448,
+      "sha256": "bf18f5555d86c329bd96c0c641ad72b8ed0e0b0d3af5a1e91f9536f093d66339"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-d\\microvascular-unrigged.10d",
+      "bytes": 582464,
+      "sha256": "0d5d9b90df8dc06297720d9302db19e8d63b555fb4fccbb408acb2d54143f4c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-d\\postcapillary-venular-lumen.10d",
+      "bytes": 422272,
+      "sha256": "2cbfa933498face45c3ddde94c1d63ff9a3a0d502708014f2bdaac81148172f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e\\card-micro-capillary-r2.10d",
+      "bytes": 525632,
+      "sha256": "e5233e10e68eb624f2f72fae5df3afbf04f4bb82e6204990846c01a493a02f21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e\\microvascular-unrigged.10d",
+      "bytes": 523648,
+      "sha256": "c1373bc4ae1dbe1b13d8cedc02870158c143f1fe6830aca29da6058778d4b97b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e\\postcapillary-venular-lumen.10d",
+      "bytes": 402624,
+      "sha256": "17ee71cade18dd010e44cd59b11cbd67cc01365ff1f5e6fde2799201e54d0f17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e-strict\\card-micro-capillary-r2.10d",
+      "bytes": 525632,
+      "sha256": "e5233e10e68eb624f2f72fae5df3afbf04f4bb82e6204990846c01a493a02f21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e-strict\\microvascular-unrigged.10d",
+      "bytes": 523648,
+      "sha256": "c1373bc4ae1dbe1b13d8cedc02870158c143f1fe6830aca29da6058778d4b97b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e-strict\\postcapillary-venular-lumen.10d",
+      "bytes": 402624,
+      "sha256": "17ee71cade18dd010e44cd59b11cbd67cc01365ff1f5e6fde2799201e54d0f17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f\\card-micro-capillary-r2.10d",
+      "bytes": 530496,
+      "sha256": "49a2966054fc1ea5790260ff0de1b51a417bae12683a6de5de49ac7efc7b5d0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f\\microvascular-unrigged.10d",
+      "bytes": 528512,
+      "sha256": "6c9134dc2a3f6a17c4eb005b7e85d9d71d63c57c6b4ced72f731f701f30b2c62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f\\postcapillary-venular-lumen.10d",
+      "bytes": 407488,
+      "sha256": "58905448da11fe94ec3c53b1bfdd265a3e8d76198d0f1e339c481ad77442101b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f-strict\\card-micro-capillary-r2.10d",
+      "bytes": 530496,
+      "sha256": "49a2966054fc1ea5790260ff0de1b51a417bae12683a6de5de49ac7efc7b5d0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f-strict\\microvascular-unrigged.10d",
+      "bytes": 528512,
+      "sha256": "6c9134dc2a3f6a17c4eb005b7e85d9d71d63c57c6b4ced72f731f701f30b2c62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f-strict\\postcapillary-venular-lumen.10d",
+      "bytes": 407488,
+      "sha256": "58905448da11fe94ec3c53b1bfdd265a3e8d76198d0f1e339c481ad77442101b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g\\card-micro-capillary-r2.10d",
+      "bytes": 450560,
+      "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g\\microvascular-unrigged.10d",
+      "bytes": 448576,
+      "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g\\postcapillary-venular-lumen.10d",
+      "bytes": 378240,
+      "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g-strict\\card-micro-capillary-r2.10d",
+      "bytes": 450560,
+      "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g-strict\\microvascular-unrigged.10d",
+      "bytes": 448576,
+      "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g-strict\\postcapillary-venular-lumen.10d",
+      "bytes": 378240,
+      "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\strict\\export\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.10d",
+      "bytes": 450560,
+      "sha256": "9988030691fb55a127df9c7da67f2ad7072c0171e9df47c1bb65fc3ae4d300e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\strict\\export\\microvascular-unrigged.10d",
+      "bytes": 448576,
+      "sha256": "107e8b503881b86e0e82438f8ee44476472919ea8697374619db1e3e3816f014"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\strict\\export\\postcapillary-venular-lumen.10d",
+      "bytes": 378240,
+      "sha256": "b8658f7329a21c5a26e3ca2645a152febe7959311100eafb11113c8d452c566e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\element.q42",
+      "bytes": 2757,
+      "sha256": "e6d0aa6038a0a498284b7200c78069cbd20b9a014fc2bacc6ad189c83ec13fd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-b-source\\element.q42",
+      "bytes": 2757,
+      "sha256": "bb0638baf25dde015ba153924a741cd8de71986e2eefd3a2b1f8dff103811dbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-c-source\\element.q42",
+      "bytes": 2967,
+      "sha256": "9befece05b9b2711d0eb133012db4f16d43f0b189a37b315a4f29a4247b73166"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-d-source\\element.q42",
+      "bytes": 2967,
+      "sha256": "45e595726be83a41c6b3342482b1857d873daeeb8682bc7072445a3d7f70f70a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e-source\\element.q42",
+      "bytes": 2967,
+      "sha256": "0bbf18ab67dea17ead405a83655bb9b85fcd23ec740ab25479808b39837c6665"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f-source\\element.q42",
+      "bytes": 2967,
+      "sha256": "52ddb0765e1d5c1c1f22f288e917ed0b634147f7e5fa7e4d820bb96223db1c1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g-source\\element.q42",
+      "bytes": 2967,
+      "sha256": "9941cac6933ed1c05466c48418c953815b49584e59c4500da8527c9d60fbac5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g-strict\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "9941cac6933ed1c05466c48418c953815b49584e59c4500da8527c9d60fbac5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-g\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "9941cac6933ed1c05466c48418c953815b49584e59c4500da8527c9d60fbac5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f-strict\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "52ddb0765e1d5c1c1f22f288e917ed0b634147f7e5fa7e4d820bb96223db1c1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-f\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "52ddb0765e1d5c1c1f22f288e917ed0b634147f7e5fa7e4d820bb96223db1c1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e-strict\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "0bbf18ab67dea17ead405a83655bb9b85fcd23ec740ab25479808b39837c6665"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-e\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "0bbf18ab67dea17ead405a83655bb9b85fcd23ec740ab25479808b39837c6665"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-d\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "45e595726be83a41c6b3342482b1857d873daeeb8682bc7072445a3d7f70f70a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-b\\semantics\\element.q42",
+      "bytes": 2757,
+      "sha256": "bb0638baf25dde015ba153924a741cd8de71986e2eefd3a2b1f8dff103811dbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a-strict\\semantics\\element.q42",
+      "bytes": 2757,
+      "sha256": "e6d0aa6038a0a498284b7200c78069cbd20b9a014fc2bacc6ad189c83ec13fd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\native-a\\semantics\\element.q42",
+      "bytes": 2757,
+      "sha256": "e6d0aa6038a0a498284b7200c78069cbd20b9a014fc2bacc6ad189c83ec13fd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\strict\\export\\semantics\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "bytes": 2967,
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\semantics\\adult-myocardial-arteriole-capillary-venule-anastomotic-bed.q42",
+      "bytes": 2967,
+      "sha256": "14109ff3eb76950950b38bf17f8666e42fb7ef2bc5d4a28a14995abb88e1e0f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave60\\card-micro-capillary-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 2967,
+      "sha256": "88322517138e54c6a55db99cef502235e4ee6afaf2896fec539f118671ba366f"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

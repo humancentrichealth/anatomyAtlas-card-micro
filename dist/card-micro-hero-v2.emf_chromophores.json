@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "aorta_arch_descending",
+  "tissue_profile": "cardiovascular",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.5842,
+      0.2717,
+      0.2524
+    ],
+    "p10_srgb": [
+      0.3451,
+      0.1137,
+      0.1059
+    ],
+    "p90_srgb": [
+      0.8118,
+      0.4784,
+      0.451
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.5315,
+    "deoxyhemoglobin_fraction": 0.1206,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0253,
+    "melanin_lipofuscin_fraction": 0.1455,
+    "water_collagen_scattering_fraction": 0.521
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

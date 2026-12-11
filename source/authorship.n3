@@ -1,0 +1,7 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix a: <https://schema.qualiadb.org/medical-atlas#> .
+<urn:qualia:anatomy:medical-atlas:cardiac:adult-reference:adult-myocardial-arteriole-capillary-venule-anastomotic-bed:r2> dct:creator "Timothy Charles Holborn" ;
+    dct:rights "Copyright (c) 2026 Timothy Charles Holborn" ; dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    a:authoredWith "Webizen AI Synth 0.0.41.21" .
